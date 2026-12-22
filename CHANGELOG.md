@@ -4,6 +4,7 @@
 
 ### Added
 
+- Usage & Spend: add up Claude and Codex cost from this Mac and other Mac, Windows or Linux computers over SSH, counting copied logs once ([docs](docs/all-computers.md)). Builds on the idea in #4841. Thanks @salmonumbrella!
 - Network: add an opt-in HTTP/HTTPS/SOCKS5 proxy for CodexBar's own requests (Settings → General, applied after restart). Local destinations stay direct, and the CLI honors the standard proxy environment variables (#5472, #5248). Thanks @placenameday!
 - CLI: set, rotate, and remove user-plugin secrets with `codexbar plugin secret set|unset <plugin> <key>`, reading values from stdin and never overwriting concurrent config edits (#5464, #5245). Thanks @KLIEBHAN!
 - Claude: show weekly Duet credit and expiry from Web usage as its own allowance, kept with its owning organization (#5470, #5199). Thanks @davisonio!

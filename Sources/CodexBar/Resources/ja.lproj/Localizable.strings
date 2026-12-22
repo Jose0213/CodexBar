@@ -2707,3 +2707,17 @@
 "Mistral billing budget request failed." = "Mistralの請求予算の取得に失敗しました。";
 "Grok Bot: %@ charged · %d request (%@)" = "Grok Bot: %1$@ 課金 · %2$d リクエスト (%3$@)";
 "Grok Bot: %@ charged · %d requests (%@)" = "Grok Bot: %1$@ 課金 · %2$d リクエスト (%3$@)";
+"All computers" = "すべてのコンピュータ";
+"Claude and Codex usage from this Mac and your other computers. Copied logs count once." = "このMacとほかのコンピュータのClaudeとCodexの使用量です。コピーされたログは1回だけ数えます。";
+"%@ requests have no known price and count as $0." = "%@件のリクエストは価格が不明なため、$0として計算されます。";
+"Some log files couldn't be read." = "一部のログファイルを読み取れませんでした。";
+"Add a computer" = "コンピュータを追加";
+"Any Mac, Windows or Linux computer you can reach over SSH with a key. It needs Node.js." = "鍵を使ってSSHで接続できるMac、Windows、Linuxのコンピュータ。Node.jsが必要です。";
+"On several computers" = "複数のコンピュータ";
+"Computer %d" = "コンピュータ%d";
+"Enter one SSH host alias or user@host." = "SSHホストのエイリアスまたはuser@hostを1つ入力してください。";
+"Offline or not reachable over SSH." = "オフラインか、SSHで接続できません。";
+"SSH sign-in failed. Connect once in Terminal, using a key, then try again." = "SSHのサインインに失敗しました。ターミナルで鍵を使って一度接続してから、もう一度お試しください。";
+"Node.js isn't installed on that computer." = "そのコンピュータにNode.jsがインストールされていません。";
+"That computer's reply was incomplete. Try again." = "そのコンピュータからの応答が不完全でした。もう一度お試しください。";
+"The saved usage history couldn't be opened." = "保存された使用履歴を開けませんでした。";

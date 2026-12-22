@@ -2709,3 +2709,17 @@
 "Mistral billing budget request failed." = "Permintaan anggaran penagihan Mistral gagal.";
 "Grok Bot: %@ charged · %d request (%@)" = "Grok Bot: %1$@ ditagih · %2$d permintaan (%3$@)";
 "Grok Bot: %@ charged · %d requests (%@)" = "Grok Bot: %1$@ ditagih · %2$d permintaan (%3$@)";
+"All computers" = "Semua komputer";
+"Claude and Codex usage from this Mac and your other computers. Copied logs count once." = "Penggunaan Claude dan Codex dari Mac ini dan komputer Anda yang lain. Log yang disalin dihitung sekali.";
+"%@ requests have no known price and count as $0." = "%@ permintaan tidak memiliki harga yang diketahui dan dihitung $0.";
+"Some log files couldn't be read." = "Beberapa berkas log tidak dapat dibaca.";
+"Add a computer" = "Tambah komputer";
+"Any Mac, Windows or Linux computer you can reach over SSH with a key. It needs Node.js." = "Komputer Mac, Windows, atau Linux apa pun yang dapat dijangkau lewat SSH dengan kunci. Memerlukan Node.js.";
+"On several computers" = "Di beberapa komputer";
+"Computer %d" = "Komputer %d";
+"Enter one SSH host alias or user@host." = "Masukkan satu alias host SSH atau user@host.";
+"Offline or not reachable over SSH." = "Luring atau tidak terjangkau lewat SSH.";
+"SSH sign-in failed. Connect once in Terminal, using a key, then try again." = "Gagal masuk SSH. Hubungkan sekali di Terminal dengan kunci, lalu coba lagi.";
+"Node.js isn't installed on that computer." = "Node.js tidak terpasang di komputer itu.";
+"That computer's reply was incomplete. Try again." = "Balasan komputer itu tidak lengkap. Coba lagi.";
+"The saved usage history couldn't be opened." = "Riwayat penggunaan tersimpan tidak dapat dibuka.";

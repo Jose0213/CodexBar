@@ -2710,3 +2710,17 @@
 "Mistral billing budget request failed." = "Mistral faturalandırma bütçesi isteği başarısız oldu.";
 "Grok Bot: %@ charged · %d request (%@)" = "Grok Bot: %1$@ ücretlendirildi · %2$d istek (%3$@)";
 "Grok Bot: %@ charged · %d requests (%@)" = "Grok Bot: %1$@ ücretlendirildi · %2$d istek (%3$@)";
+"All computers" = "Tüm bilgisayarlar";
+"Claude and Codex usage from this Mac and your other computers. Copied logs count once." = "Bu Mac ve diğer bilgisayarlarınızdaki Claude ve Codex kullanımı. Kopyalanan günlükler bir kez sayılır.";
+"%@ requests have no known price and count as $0." = "%@ isteğin bilinen bir fiyatı yok ve $0 sayılıyor.";
+"Some log files couldn't be read." = "Bazı günlük dosyaları okunamadı.";
+"Add a computer" = "Bilgisayar ekle";
+"Any Mac, Windows or Linux computer you can reach over SSH with a key. It needs Node.js." = "SSH ile anahtar kullanarak erişebildiğiniz herhangi bir Mac, Windows veya Linux bilgisayar. Node.js gerekir.";
+"On several computers" = "Birden fazla bilgisayarda";
+"Computer %d" = "Bilgisayar %d";
+"Enter one SSH host alias or user@host." = "Tek bir SSH ana bilgisayar takma adı veya user@host girin.";
+"Offline or not reachable over SSH." = "Çevrimdışı veya SSH ile erişilemiyor.";
+"SSH sign-in failed. Connect once in Terminal, using a key, then try again." = "SSH oturumu açılamadı. Terminal'de anahtarla bir kez bağlanıp yeniden deneyin.";
+"Node.js isn't installed on that computer." = "Bu bilgisayarda Node.js yüklü değil.";
+"That computer's reply was incomplete. Try again." = "Bu bilgisayarın yanıtı eksikti. Yeniden deneyin.";
+"The saved usage history couldn't be opened." = "Kayıtlı kullanım geçmişi açılamadı.";

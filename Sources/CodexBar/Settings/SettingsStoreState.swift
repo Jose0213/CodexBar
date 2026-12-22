@@ -111,6 +111,7 @@ struct SettingsDefaultsState {
     var agentSessionsRemoteEnabled: Bool
     var agentSessionLabelStyleRaw: String
     var agentSessionsManualHosts: String
+    var machineSpendHosts: String
     var agentSessionsHideUnreachableHosts: Bool
     var preferredCurrencyCode: String
     var iCloudSyncEnabled: Bool

@@ -1118,6 +1118,12 @@ extension SettingsStore {
         set { self.setDefault(\.agentSessionLabelStyleRaw, newValue.rawValue, key: "agentSessionLabelStyle") }
     }
 
+    /// Other computers whose Claude and Codex usage is added up in Usage & Spend, comma separated. Never synced.
+    var machineSpendHosts: String {
+        get { self.defaultsState.machineSpendHosts }
+        set { self.setDefault(\.machineSpendHosts, newValue, key: "machineSpendHosts") }
+    }
+
     var agentSessionsManualHosts: String {
         get { self.defaultsState.agentSessionsManualHosts }
         set { self.setDefault(\.agentSessionsManualHosts, newValue, key: "agentSessionsManualHosts") }

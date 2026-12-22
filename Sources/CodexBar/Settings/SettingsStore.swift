@@ -729,6 +729,7 @@ extension SettingsStore {
             agentSessionLabelStyleRaw: userDefaults.string(forKey: "agentSessionLabelStyle")
                 ?? AgentSessionLabelStyle.project.rawValue,
             agentSessionsManualHosts: userDefaults.string(forKey: "agentSessionsManualHosts") ?? "",
+            machineSpendHosts: userDefaults.string(forKey: "machineSpendHosts") ?? "",
             agentSessionsHideUnreachableHosts: storedBool("agentSessionsHideUnreachableHosts"),
             preferredCurrencyCode: userDefaults.string(forKey: "preferredCurrencyCode") ?? "USD",
             iCloudSyncEnabled: storedBool("iCloudSyncEnabled"),

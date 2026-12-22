@@ -2697,3 +2697,17 @@
 "Mistral billing budget request failed." = "Mistral 计费预算请求失败。";
 "Grok Bot: %@ charged · %d request (%@)" = "Grok Bot：%1$@ 已计费 · %2$d 次请求（%3$@）";
 "Grok Bot: %@ charged · %d requests (%@)" = "Grok Bot：%1$@ 已计费 · %2$d 次请求（%3$@）";
+"All computers" = "所有电脑";
+"Claude and Codex usage from this Mac and your other computers. Copied logs count once." = "这台 Mac 和你其他电脑上的 Claude 与 Codex 用量。复制的日志只计算一次。";
+"%@ requests have no known price and count as $0." = "%@ 个请求没有已知价格，按 $0 计算。";
+"Some log files couldn't be read." = "部分日志文件无法读取。";
+"Add a computer" = "添加电脑";
+"Any Mac, Windows or Linux computer you can reach over SSH with a key. It needs Node.js." = "任何可使用密钥通过 SSH 连接的 Mac、Windows 或 Linux 电脑。需要 Node.js。";
+"On several computers" = "在多台电脑上";
+"Computer %d" = "电脑 %d";
+"Enter one SSH host alias or user@host." = "请输入一个 SSH 主机别名或 user@host。";
+"Offline or not reachable over SSH." = "离线或无法通过 SSH 连接。";
+"SSH sign-in failed. Connect once in Terminal, using a key, then try again." = "SSH 登录失败。请先在“终端”中使用密钥连接一次，然后重试。";
+"Node.js isn't installed on that computer." = "那台电脑未安装 Node.js。";
+"That computer's reply was incomplete. Try again." = "那台电脑的回复不完整。请重试。";
+"The saved usage history couldn't be opened." = "无法打开已保存的用量历史。";

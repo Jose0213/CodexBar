@@ -143,6 +143,9 @@ struct SpendDashboardPane: View {
                     self.refreshStatus
                     self.codexCostCatchUpPanel
                     self.content
+                    if self.settings.costUsageEnabled {
+                        MachineSpendPanel(settings: self.settings, period: self.controller.selectedPeriod)
+                    }
                     self.dataControls
                 }
             }

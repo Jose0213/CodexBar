@@ -2716,3 +2716,17 @@
 "Mistral billing budget request failed." = "Mistral billing budget request failed.";
 "Grok Bot: %@ charged · %d request (%@)" = "Grok Bot: %@ charged · %d request (%@)";
 "Grok Bot: %@ charged · %d requests (%@)" = "Grok Bot: %@ charged · %d requests (%@)";
+"All computers" = "All computers";
+"Claude and Codex usage from this Mac and your other computers. Copied logs count once." = "Claude and Codex usage from this Mac and your other computers. Copied logs count once.";
+"%@ requests have no known price and count as $0." = "%@ requests have no known price and count as $0.";
+"Some log files couldn't be read." = "Some log files couldn't be read.";
+"Add a computer" = "Add a computer";
+"Any Mac, Windows or Linux computer you can reach over SSH with a key. It needs Node.js." = "Any Mac, Windows or Linux computer you can reach over SSH with a key. It needs Node.js.";
+"On several computers" = "On several computers";
+"Computer %d" = "Computer %d";
+"Enter one SSH host alias or user@host." = "Enter one SSH host alias or user@host.";
+"Offline or not reachable over SSH." = "Offline or not reachable over SSH.";
+"SSH sign-in failed. Connect once in Terminal, using a key, then try again." = "SSH sign-in failed. Connect once in Terminal, using a key, then try again.";
+"Node.js isn't installed on that computer." = "Node.js isn't installed on that computer.";
+"That computer's reply was incomplete. Try again." = "That computer's reply was incomplete. Try again.";
+"The saved usage history couldn't be opened." = "The saved usage history couldn't be opened.";

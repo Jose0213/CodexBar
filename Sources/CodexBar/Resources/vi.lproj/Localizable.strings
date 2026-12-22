@@ -2708,3 +2708,17 @@
 "Mistral billing budget request failed." = "Yêu cầu ngân sách thanh toán Mistral thất bại.";
 "Grok Bot: %@ charged · %d request (%@)" = "Grok Bot: %1$@ đã tính phí · %2$d yêu cầu (%3$@)";
 "Grok Bot: %@ charged · %d requests (%@)" = "Grok Bot: %1$@ đã tính phí · %2$d yêu cầu (%3$@)";
+"All computers" = "Tất cả máy tính";
+"Claude and Codex usage from this Mac and your other computers. Copied logs count once." = "Mức sử dụng Claude và Codex từ máy Mac này và các máy tính khác của bạn. Nhật ký sao chép chỉ tính một lần.";
+"%@ requests have no known price and count as $0." = "%@ yêu cầu không có giá đã biết và được tính là $0.";
+"Some log files couldn't be read." = "Không đọc được một số tệp nhật ký.";
+"Add a computer" = "Thêm máy tính";
+"Any Mac, Windows or Linux computer you can reach over SSH with a key. It needs Node.js." = "Bất kỳ máy tính Mac, Windows hoặc Linux nào bạn truy cập được qua SSH bằng khóa. Cần có Node.js.";
+"On several computers" = "Trên nhiều máy tính";
+"Computer %d" = "Máy tính %d";
+"Enter one SSH host alias or user@host." = "Nhập một bí danh máy chủ SSH hoặc user@host.";
+"Offline or not reachable over SSH." = "Ngoại tuyến hoặc không truy cập được qua SSH.";
+"SSH sign-in failed. Connect once in Terminal, using a key, then try again." = "Đăng nhập SSH không thành công. Hãy kết nối một lần trong Terminal bằng khóa rồi thử lại.";
+"Node.js isn't installed on that computer." = "Node.js chưa được cài đặt trên máy tính đó.";
+"That computer's reply was incomplete. Try again." = "Phản hồi của máy tính đó không đầy đủ. Hãy thử lại.";
+"The saved usage history couldn't be opened." = "Không mở được lịch sử sử dụng đã lưu.";

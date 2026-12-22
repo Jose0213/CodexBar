@@ -2709,3 +2709,17 @@
 "Mistral billing budget request failed." = "คำของบประมาณการเรียกเก็บเงินของ Mistral ล้มเหลว";
 "Grok Bot: %@ charged · %d request (%@)" = "Grok Bot: เรียกเก็บ %1$@ · %2$d คำขอ (%3$@)";
 "Grok Bot: %@ charged · %d requests (%@)" = "Grok Bot: เรียกเก็บ %1$@ · %2$d คำขอ (%3$@)";
+"All computers" = "คอมพิวเตอร์ทั้งหมด";
+"Claude and Codex usage from this Mac and your other computers. Copied logs count once." = "การใช้งาน Claude และ Codex จาก Mac เครื่องนี้และคอมพิวเตอร์เครื่องอื่นของคุณ บันทึกที่คัดลอกมาจะนับครั้งเดียว";
+"%@ requests have no known price and count as $0." = "คำขอ %@ รายการไม่มีราคาที่ทราบและนับเป็น $0";
+"Some log files couldn't be read." = "อ่านไฟล์บันทึกบางไฟล์ไม่ได้";
+"Add a computer" = "เพิ่มคอมพิวเตอร์";
+"Any Mac, Windows or Linux computer you can reach over SSH with a key. It needs Node.js." = "คอมพิวเตอร์ Mac, Windows หรือ Linux ที่เข้าถึงผ่าน SSH ด้วยคีย์ได้ ต้องมี Node.js";
+"On several computers" = "บนคอมพิวเตอร์หลายเครื่อง";
+"Computer %d" = "คอมพิวเตอร์ %d";
+"Enter one SSH host alias or user@host." = "ป้อนชื่อแทนโฮสต์ SSH หรือ user@host หนึ่งรายการ";
+"Offline or not reachable over SSH." = "ออฟไลน์หรือเข้าถึงผ่าน SSH ไม่ได้";
+"SSH sign-in failed. Connect once in Terminal, using a key, then try again." = "ลงชื่อเข้าใช้ SSH ไม่สำเร็จ เชื่อมต่อด้วยคีย์ใน Terminal หนึ่งครั้งแล้วลองอีกครั้ง";
+"Node.js isn't installed on that computer." = "ไม่ได้ติดตั้ง Node.js บนคอมพิวเตอร์เครื่องนั้น";
+"That computer's reply was incomplete. Try again." = "การตอบกลับจากคอมพิวเตอร์เครื่องนั้นไม่ครบถ้วน ลองอีกครั้ง";
+"The saved usage history couldn't be opened." = "เปิดประวัติการใช้งานที่บันทึกไว้ไม่ได้";

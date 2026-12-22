@@ -2675,3 +2675,17 @@
 "Mistral billing budget request failed." = "Mistral 청구 예산 요청에 실패했습니다.";
 "Grok Bot: %@ charged · %d request (%@)" = "Grok Bot: %1$@ 청구 · %2$d회 요청 (%3$@)";
 "Grok Bot: %@ charged · %d requests (%@)" = "Grok Bot: %1$@ 청구 · %2$d회 요청 (%3$@)";
+"All computers" = "모든 컴퓨터";
+"Claude and Codex usage from this Mac and your other computers. Copied logs count once." = "이 Mac과 다른 컴퓨터의 Claude 및 Codex 사용량입니다. 복사된 로그는 한 번만 계산됩니다.";
+"%@ requests have no known price and count as $0." = "요청 %@개는 알려진 가격이 없어 $0로 계산됩니다.";
+"Some log files couldn't be read." = "일부 로그 파일을 읽을 수 없습니다.";
+"Add a computer" = "컴퓨터 추가";
+"Any Mac, Windows or Linux computer you can reach over SSH with a key. It needs Node.js." = "키를 사용해 SSH로 연결할 수 있는 Mac, Windows 또는 Linux 컴퓨터. Node.js가 필요합니다.";
+"On several computers" = "여러 컴퓨터";
+"Computer %d" = "컴퓨터 %d";
+"Enter one SSH host alias or user@host." = "SSH 호스트 별칭 또는 user@host를 하나 입력하세요.";
+"Offline or not reachable over SSH." = "오프라인이거나 SSH로 연결할 수 없습니다.";
+"SSH sign-in failed. Connect once in Terminal, using a key, then try again." = "SSH 로그인에 실패했습니다. 터미널에서 키로 한 번 연결한 후 다시 시도하세요.";
+"Node.js isn't installed on that computer." = "해당 컴퓨터에 Node.js가 설치되어 있지 않습니다.";
+"That computer's reply was incomplete. Try again." = "해당 컴퓨터의 응답이 불완전합니다. 다시 시도하세요.";
+"The saved usage history couldn't be opened." = "저장된 사용 기록을 열 수 없습니다.";

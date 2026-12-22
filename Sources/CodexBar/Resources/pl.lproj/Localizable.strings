@@ -2710,3 +2710,17 @@
 "Mistral billing budget request failed." = "Żądanie budżetu rozliczeń Mistral nie powiodło się.";
 "Grok Bot: %@ charged · %d request (%@)" = "Grok Bot: %1$@ naliczono · %2$d żądanie (%3$@)";
 "Grok Bot: %@ charged · %d requests (%@)" = "Grok Bot: %1$@ naliczono · %2$d żądania (%3$@)";
+"All computers" = "Wszystkie komputery";
+"Claude and Codex usage from this Mac and your other computers. Copied logs count once." = "Użycie Claude i Codex na tym Macu i Twoich innych komputerach. Skopiowane dzienniki liczą się raz.";
+"%@ requests have no known price and count as $0." = "Żądania bez znanej ceny: %@. Liczą się jako $0.";
+"Some log files couldn't be read." = "Nie udało się odczytać niektórych plików dziennika.";
+"Add a computer" = "Dodaj komputer";
+"Any Mac, Windows or Linux computer you can reach over SSH with a key. It needs Node.js." = "Dowolny komputer Mac, Windows lub Linux dostępny przez SSH z użyciem klucza. Wymaga Node.js.";
+"On several computers" = "Na kilku komputerach";
+"Computer %d" = "Komputer %d";
+"Enter one SSH host alias or user@host." = "Wpisz jeden alias hosta SSH lub user@host.";
+"Offline or not reachable over SSH." = "Offline lub niedostępny przez SSH.";
+"SSH sign-in failed. Connect once in Terminal, using a key, then try again." = "Logowanie SSH nie powiodło się. Połącz się raz w Terminalu, używając klucza, i spróbuj ponownie.";
+"Node.js isn't installed on that computer." = "Node.js nie jest zainstalowany na tym komputerze.";
+"That computer's reply was incomplete. Try again." = "Odpowiedź tego komputera była niekompletna. Spróbuj ponownie.";
+"The saved usage history couldn't be opened." = "Nie udało się otworzyć zapisanej historii użycia.";
