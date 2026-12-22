@@ -1,5 +1,7 @@
 # CodexBar 🎚️ — May your tokens never run out.
 
+> **This fork** of [steipete/CodexBar](https://github.com/steipete/CodexBar) adds an [All computers](docs/all-computers.md) panel to Usage & Spend. It adds up Claude and Codex cost from your Mac, Windows and Linux computers over SSH, counting copied logs once. To use it, build from source with `./Scripts/package_app.sh`; upstream's downloads and Homebrew cask don't include it.
+
 > Every AI coding limit, in your menu bar.
 
 [![Latest release](https://img.shields.io/github/v/release/steipete/CodexBar?style=flat-square&color=0a0a0c)](https://github.com/steipete/CodexBar/releases/latest)
